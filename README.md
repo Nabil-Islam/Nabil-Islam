@@ -25,4 +25,4 @@ Docker / Apptainer · conda · Git · Linux and the command line (Neovim)
 
 ## Contact
 
-[nabil8976@gmail.com](mailto:nabil8976@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/btr-nabil-islam/) · [nabil8976@gmail.com](mailto:nabil8976@gmail.com)
