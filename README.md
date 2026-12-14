@@ -1,14 +1,18 @@
 # Nabil Islam
 
-Bioinformatician in Melbourne. MSc (Bioinformatics), University of Melbourne.
+Data scientist in Melbourne working on machine learning for genomics and health data.
+MSc (Bioinformatics), University of Melbourne.
 
-I build machine-learning models and reproducible pipelines for genomics, mostly
-for bacterial and human sequencing data, on HPC.
+I trained as a biologist first (molecular biology, physiology, anatomy, and a
+year-long Honours project with RNA-seq and wet-lab validation), then moved into
+maths and software. So I can frame the biological question, build the model and
+the pipeline, and check whether the result makes biological sense.
 
-- **Now:** summer research intern in the Mao Lab, Melbourne Integrative Genomics,
-  working on single-cell RNA-seq and copy-number variation.
-- **MSc project** (Peter Doherty Institute): drug-resistance prediction for
-  *Mycobacterium tuberculosis* from ~45,000 public genomes.
+- **Now:** summer research intern in the Mao Lab, Melbourne Integrative Genomics.
+  Imputing single-cell-level expression from bulk RNA-seq (in progress), with
+  mapping of single-cell profiles onto microscopy/spatial sections planned next.
+- **MSc project** (Peter Doherty Institute): interpretable neural networks for
+  *Mycobacterium tuberculosis* drug resistance, trained on ~45,000 public genomes.
 
 ## Projects
 
@@ -20,8 +24,13 @@ for bacterial and human sequencing data, on HPC.
 
 ## Tools
 
-Python (pandas, scikit-learn, TensorFlow/Keras) · R · Snakemake · SLURM ·
-Docker / Apptainer · conda · Git · Linux and the command line (Neovim)
+**ML and stats:** Python (TensorFlow/Keras, scikit-learn, NumPy, pandas, SciPy) · R ·
+cross-validation, calibration and leakage audits · stratified hypothesis testing
+
+**Engineering:** Snakemake · SLURM/HPC · Docker / Apptainer · Git and GitHub Actions ·
+pytest · Linux and the command line (Neovim)
+
+**Domain:** genomics and variant analysis · bulk and single-cell RNA-seq · antimicrobial resistance
 
 ## Contact
 
