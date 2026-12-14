@@ -6,7 +6,17 @@ MSc (Bioinformatics), University of Melbourne.
 I trained as a biologist first (molecular biology, physiology, anatomy, and a
 year-long Honours project with RNA-seq and wet-lab validation), then moved into
 maths and software. So I can frame the biological question, build the model and
-the pipeline, and check whether the result makes biological sense.
+the pipeline, and check whether the result makes biological sense. A few places
+where the biology changed the modelling:
+
+- **Known biology as the starting point.** In neural-tbprof each weight is one
+  mutation, initialised from the WHO resistance catalogue and anchored there, so the
+  network only departs from known biology where the data clearly support it.
+- **Confounding, not discovery.** Candidate resistance variants in the PE/PPE genes
+  looked significant until I stratified by lineage and MDR status. *M. tuberculosis*
+  is clonal, so most were riding along with resistant lineages.
+- **Bench check on a computational result.** In my Honours RNA-seq project, 3'RACE
+  validation exposed a growth-media confounder in the expression signal.
 
 - **Now:** summer research intern in the Mao Lab, Melbourne Integrative Genomics.
   Imputing single-cell-level expression from bulk RNA-seq (in progress), with
@@ -18,7 +28,7 @@ the pipeline, and check whether the result makes biological sense.
 
 | Project | What it is |
 |---|---|
-| [neural-tbprof](https://github.com/Nabil-Islam/neural-tbprof) | Interpretable per-drug neural networks for TB drug resistance, initialised from the WHO mutation catalogue and benchmarked against TB-Profiler at matched specificity. TensorFlow/Keras, tested in CI. |
+| [neural-tbprof](https://github.com/Nabil-Islam/neural-tbprof) | Interpretable per-drug neural networks for TB drug resistance, initialised from the WHO mutation catalogue and benchmarked against TB-Profiler at matched specificity. Now integrated into a web-app pipeline by the supervising group. TensorFlow/Keras, tested in CI. |
 | [tb-run](https://github.com/Nabil-Islam/tb-run) | Snakemake workflow that downloads and profiles tens of thousands of *M. tuberculosis* runs from ENA/SRA on a SLURM cluster, with containers and run-level QC. |
 | [MSc thesis](https://github.com/Nabil-Islam/masters-project) | Thesis and final presentation: discovering novel *M. tuberculosis* resistance mutations. |
 
