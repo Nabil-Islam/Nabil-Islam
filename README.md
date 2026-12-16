@@ -28,7 +28,7 @@ where the biology changed the modelling:
 
 | Project | What it is |
 |---|---|
-| [neural-tbprof](https://github.com/Nabil-Islam/neural-tbprof) | Interpretable per-drug neural networks for TB drug resistance, initialised from the WHO mutation catalogue and benchmarked against TB-Profiler at matched specificity. Now integrated into a web-app pipeline by the supervising group. TensorFlow/Keras, tested in CI. |
+| [neural-tbprof](https://github.com/Nabil-Islam/neural-tbprof) | Interpretable per-drug neural networks for TB drug resistance, initialised from the WHO mutation catalogue and benchmarked against TB-Profiler at matched specificity. Now integrated into Unevenly, a web app built by Prof. Lachlan Coin's group at the Doherty Institute. TensorFlow/Keras, tested in CI. |
 | [tb-run](https://github.com/Nabil-Islam/tb-run) | Snakemake workflow that downloads and profiles tens of thousands of *M. tuberculosis* runs from ENA/SRA on a SLURM cluster, with containers and run-level QC. |
 | [MSc thesis](https://github.com/Nabil-Islam/masters-project) | Thesis and final presentation: discovering novel *M. tuberculosis* resistance mutations. |
 
